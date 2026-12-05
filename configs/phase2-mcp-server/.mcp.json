@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-credit-clicker": {
+      "type": "http",
+      "url": "http://localhost:3939/mcp"
+    }
+  }
+}
