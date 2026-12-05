@@ -1,0 +1,19 @@
+# AI Credit Clicker: krosn's Player Workspace
+
+This is my player workspace for [AI Credit Clicker](https://github.com/krosn/ai-credit-clicker), the clicker game about burning AI credits that teaches MCP, OAuth and XAA.
+
+The game repo holds the game. This repo holds everything **I** build to beat it:
+
+- MCP client configs (e.g. connecting Claude to the game's MCP server)
+- Custom MCP clients that automate burning (timers, batching, etc.)
+- OAuth / authorization setup for unlocked tools
+- Connections to external MCP servers for the bonus phase
+- Notes on what I learned at each phase
+
+## Layout (suggested)
+
+```
+configs/   client configs for each phase
+clients/   custom MCP clients I write
+notes/     learning notes per phase
+```
